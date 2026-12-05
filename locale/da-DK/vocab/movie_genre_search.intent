@@ -1,2 +1,9 @@
-(liste|find) (film|film|film) der er (a| ) {genre}
-(liste|find) {genre} (film|film|film)
+(find|vis|list) film der er {genre}
+(find|vis|list) {genre} film
+(find|vis|list) {genre}film
+(vis|foreslå|find) [mig] [en|nogle] {genre} film
+(vis|foreslå|find) [mig] [en|nogle] {genre}film
+jeg vil se [en] {genre} film
+jeg vil se [en] {genre}film
+hvilke film er {genre}
+har du nogle gode {genre} film

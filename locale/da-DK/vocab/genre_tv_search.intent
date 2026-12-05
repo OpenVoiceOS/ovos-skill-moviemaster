@@ -1,2 +1,7 @@
-(list | find) (tv-shows | fjernsynsprogrammer | programmer) der er (en |) {genre}
-(list | find) {genre} (tv-shows | fjernsynsprogrammer | programmer)
+(find|vis|list) (tv-serier|tv-programmer|serier) der er {genre}
+(find|vis|list) {genre} (tv-serier|tv-programmer|serier)
+(vis|foreslå|find) [mig] [nogle] {genre} (tv-serier|serier)
+jeg vil se [en] {genre} (tv-serie|serie)
+jeg vil se [nogle] {genre} (tv-serier|serier)
+jeg vil se {genre}
+har du nogle gode {genre} serier
