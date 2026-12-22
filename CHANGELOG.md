@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.7.4a2](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.4a2) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.4a1...0.7.4a2)
+
+**Merged pull requests:**
+
+- fix\(da-DK\): popular and recommended movies keep the films the Danish lines dropped [\#147](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/147) ([andlo](https://github.com/andlo))
+- translate\(da-DK\): rewrite genre, popular and top intents [\#146](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/146) ([andlo](https://github.com/andlo))
+
 ## [0.7.4a1](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.4a1) (2026-10-29)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.3a2...0.7.4a1)
@@ -365,17 +374,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.0.13a1...0.0.13a2)
 
-**Merged pull requests:**
-
-- Update dependency python to 3.14 [\#44](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/44) ([renovate[bot]](https://github.com/apps/renovate))
-
 ## [0.0.13a1](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.0.13a1) (2025-12-19)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/V0.0.12...0.0.13a1)
-
-**Merged pull requests:**
-
-- Configure Renovate [\#43](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/43) ([renovate[bot]](https://github.com/apps/renovate))
 
 ## [V0.0.12](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/V0.0.12) (2025-06-08)
 
