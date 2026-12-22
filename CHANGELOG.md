@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.5a1](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.5a1) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.4a3...0.7.5a1)
+
+**Merged pull requests:**
+
+- fix: drop the unused ovos-number-parser dependency [\#151](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/151) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.7.4a3](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.4a3) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.4a2...0.7.4a3)
@@ -373,10 +381,6 @@
 ## [0.0.13a3](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.0.13a3) (2025-12-19)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.0.13a2...0.0.13a3)
-
-**Merged pull requests:**
-
-- Update dependency ovos\_workshop to v8 [\#49](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/49) ([renovate[bot]](https://github.com/apps/renovate))
 
 ## [0.0.13a2](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.0.13a2) (2025-12-19)
 
