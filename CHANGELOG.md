@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.4a3](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.4a3) (2026-12-22)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.4a2...0.7.4a3)
+
+**Merged pull requests:**
+
+- ci: publish the alpha when a fork pull request is merged [\#149](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/149) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.7.4a2](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.4a2) (2026-12-22)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.4a1...0.7.4a2)
