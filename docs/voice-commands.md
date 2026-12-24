@@ -17,16 +17,16 @@ The answers are lines of the `.dialog` files in `locale/en-US/dialog/`.
 
 | Intent | You say | It answers | Dialog file |
 | --- | --- | --- | --- |
-| `movie_description.intent` | "Tell me about the movie Stripes" | "here is a synopsis of the movie {movie}." | `movie_description.dialog` |
-| `movie_year.intent` | "When was the movie Stripes made" | "the movie {movie} was made on {year}" | `movie_year.dialog` |
-| `movie_cast.intent` | "who acts in the movie Stripes" | "Here is the cast of {movie}; {actorlist} and {lastactor}" | `movie_cast.dialog` |
-| `movie_genres.intent` | "what genres does the movie Stripes belong to" | "People consider the movie a {genrelist} or {genrelistlast}" | `movie_genre_multiple.dialog` |
-| `movie_runtime.intent` | "how long is the movie Titanic" | "The movie {movie} is {runtime} minutes long." | `movie_runtime.dialog` |
-| `movie_recommendations.intent` | "recommend a movie like Inception" | "I recommend the movies {movielist} and {lastmovie}, if you like the movie {movie}" | `movie_recommendations.dialog` |
-| `movie_popular.intent` | "show me popular movies" | "{popularlist} and {lastmovie} top the movie charts right now." | `movie_popular.dialog` |
-| `movie_top.intent` | "what are the top rated films" | "{toplist}, and {lastmovie} are the top movies playing now." | `movie_top.dialog` |
-| `movie_genre_search.intent` | "find action movies" | "the movies with the genre {genre} are;" | `genre_movie_search.dialog` |
-| `genre_tv_search.intent` | "find comedy tv shows" | "the TV shows with the genre {genre} are;" | `genre_tv_search.dialog` |
+| `movie_description.intent` | "Tell me about the movie Stripes" | `here is a synopsis of the movie {movie}.` | `movie_description.dialog` |
+| `movie_year.intent` | "When was the movie Stripes made" | `the movie {movie} was made on {year}` | `movie_year.dialog` |
+| `movie_cast.intent` | "who acts in the movie Stripes" | `Here is the cast of {movie}; {actorlist} and {lastactor}` | `movie_cast.dialog` |
+| `movie_genres.intent` | "what genres does the movie Stripes belong to" | `People consider the movie a {genrelist} or {genrelistlast}` | `movie_genre_multiple.dialog` |
+| `movie_runtime.intent` | "how long is the movie Titanic" | `The movie {movie} is {runtime} minutes long.` | `movie_runtime.dialog` |
+| `movie_recommendations.intent` | "recommend a movie like Inception" | `I recommend the movies {movielist} and {lastmovie}, if you like the movie {movie}` | `movie_recommendations.dialog` |
+| `movie_popular.intent` | "show me popular movies" | `{popularlist} and {lastmovie} top the movie charts right now.` | `movie_popular.dialog` |
+| `movie_top.intent` | "what are the top rated films" | `{toplist}, and {lastmovie} are the top movies playing now.` | `movie_top.dialog` |
+| `movie_genre_search.intent` | "find action movies" | `the movies with the genre {genre} are;` | `genre_movie_search.dialog` |
+| `genre_tv_search.intent` | "find comedy tv shows" | `the TV shows with the genre {genre} are;` | `genre_tv_search.dialog` |
 
 - For a description, the skill then speaks the TMDb summary one sentence at a time.
 - `{year}` holds the full release date, not only the year.

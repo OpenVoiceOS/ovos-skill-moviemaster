@@ -35,14 +35,14 @@ Without a key, the skill says that the key is not valid and answers no question.
 
 | You say | Result | It answers |
 | --- | --- | --- |
-| "Tell me about the movie Stripes" | The plot summary | "here is a synopsis of the movie {movie}." |
-| "When was the movie Stripes made" | The release date | "the movie {movie} was made on {year}" |
-| "who acts in the movie Stripes" | The cast | "Here is the cast of {movie}; {actorlist} and {lastactor}" |
-| "how long is the movie Titanic" | The running time | "The movie {movie} is {runtime} minutes long." |
-| "recommend a movie like Inception" | Similar films | "I recommend the movies {movielist} and {lastmovie}, if you like the movie {movie}" |
-| "show me popular movies" | The TMDb popular list | "{popularlist} and {lastmovie} top the movie charts right now." |
-| "find action movies" | Films of one genre | "the movies with the genre {genre} are;" |
-| "find comedy tv shows" | TV shows of one genre | "the TV shows with the genre {genre} are;" |
+| "Tell me about the movie Stripes" | The plot summary | `here is a synopsis of the movie {movie}.` |
+| "When was the movie Stripes made" | The release date | `the movie {movie} was made on {year}` |
+| "who acts in the movie Stripes" | The cast | `Here is the cast of {movie}; {actorlist} and {lastactor}` |
+| "how long is the movie Titanic" | The running time | `The movie {movie} is {runtime} minutes long.` |
+| "recommend a movie like Inception" | Similar films | `I recommend the movies {movielist} and {lastmovie}, if you like the movie {movie}` |
+| "show me popular movies" | The TMDb popular list | `{popularlist} and {lastmovie} top the movie charts right now.` |
+| "find action movies" | Films of one genre | `the movies with the genre {genre} are;` |
+| "find comedy tv shows" | TV shows of one genre | `the TV shows with the genre {genre} are;` |
 
 The skill picks one of the lines in the dialog file, so the words of an answer can differ.
 It also has sentences in other languages, for example "quanto tempo dura o filme Stripes" (pt-PT), "combien de temps dure le film Stripes" (fr-FR) and "hoe lang is de film Stripes" (nl-NL).

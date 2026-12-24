@@ -91,7 +91,7 @@ check(documented == set(handlers), f"voice-commands: intents {sorted(documented 
 sentences = {row["utterance"]: row["intent_label"] for row in golden("en-US")}
 answers = {}
 for intent, said, answer, dialog in intent_rows:
-    intent, said, answer, dialog = intent.strip("`"), said.strip('"'), answer.strip('"'), dialog.strip("`")
+    intent, said, answer, dialog = intent.strip("`"), said.strip('"'), answer.strip("`"), dialog.strip("`")
     check(sentences.get(said) == intent, f"golden en-US: '{said}' is {intent}")
     lines = read(f"locale/en-US/dialog/{dialog}").splitlines()
     check(any(answer in expansions(line.strip()) for line in lines), f"{dialog}: has '{answer}'")
@@ -100,7 +100,7 @@ for intent, said, answer, dialog in intent_rows:
     answers[said] = answer
 
 for said, _, answer in table("README.md", "You say", "Result"):
-    said, answer = said.strip('"'), answer.strip('"')
+    said, answer = said.strip('"'), answer.strip("`")
     check(answers.get(said) == answer, f"README: '{said}' answers '{answer}' as in voice-commands")
 
 locales = {path.name for path in (ROOT / "locale").iterdir() if path.is_dir()}
