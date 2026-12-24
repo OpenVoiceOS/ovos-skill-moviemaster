@@ -85,7 +85,7 @@ In these two languages, a word of a different question can become part of the ti
 | --- | --- | --- |
 | A question with no film title can end in an error. | Say the title in the question. | [#153](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/issues/153) |
 | A short title in lower case, such as "up", can match no film. | A lower `match_confidence` accepts more titles, and also more wrong titles. | [#156](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/issues/156) |
-| The popular and top rated lists can use the language of an earlier request. | No workaround. | [#157](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/issues/157) |
+| The popular and top rated lists can use the language of an earlier request. | First ask about a film or a genre in your language. The lists then use that language. | [#157](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/issues/157) |
 | An unknown running time is spoken as 0 minutes. | No workaround. | [#158](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/issues/158) |
 | A list with one entry gives a broken sentence. | Keep `search_depth` at 2 or more. | [#159](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/issues/159) |
 | A genre word such as "sci-fi" finds nothing. | Say the TMDb name, such as "science fiction" for films. | [#160](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/issues/160) |

@@ -31,7 +31,8 @@ Create the file if it does not exist, and put your key in it:
 ```
 
 The skill reloads the settings when `ovos-core` reports a change of the file.
-If a change has no effect, restart OpenVoiceOS.
+If a change has no effect, stop OpenVoiceOS. Make the change in the file again. Then start OpenVoiceOS.
+Do not only restart OpenVoiceOS. The skill can write its old settings to the file when it stops.
 
 ## Keys
 
