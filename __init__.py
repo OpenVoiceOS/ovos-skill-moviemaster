@@ -227,7 +227,7 @@ class MovieMaster(OVOSSkill):
         self._search_for_movie(movie)
         try:
             if self.active_movie:
-                if self.active_movie.overview is not "":
+                if self.active_movie.overview != "":
                     self.speak_dialog("movie_description", {"movie": movie})
                     for sentence in self.active_movie.overview.split(". "):
                         self.speak(sentence)
