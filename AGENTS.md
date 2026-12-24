@@ -23,11 +23,14 @@ The commands that CI runs, with the workflow file in `.github/workflows/` that r
 ```bash
 uv venv
 uv pip install --python .venv/bin/python --prerelease=allow -e '.[test]'
-.venv/bin/python -m pytest test/unittests   # build-tests.yml, coverage.yml
-.venv/bin/python -m pytest test/end2end/    # ovoscope.yml
-ruff check .                                # lint.yml (does not block a merge)
+.venv/bin/pytest test/unittests             # build-tests.yml; coverage.yml adds --cov
+XDG_CONFIG_HOME=$(mktemp -d) .venv/bin/python -m pytest test/end2end/    # ovoscope.yml
+ruff check .                                # lint.yml (ruff findings do not fail the job, actionlint findings do)
 python3 docs/check_examples.py              # the tables in README.md and docs/ (no workflow runs it)
 ```
+
+Set `XDG_CONFIG_HOME` to an empty folder for the end2end tests.
+`test_effect_assertions.py` writes `match_confidence` 0.0 to the settings file of the skill ([#165](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/issues/165)).
 
 The workflows install the system packages `swig` and `libfann-dev` before the tests.
 
