@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.6a1](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.6a1) (2026-12-27)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.5a2...0.7.6a1)
+
+**Merged pull requests:**
+
+- fix: compare movie overview by value to avoid SyntaxWarning [\#173](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/173) ([Beehtrix](https://github.com/Beehtrix))
+
 ## [0.7.5a2](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.5a2) (2026-12-24)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.5a1...0.7.5a2)
@@ -372,17 +380,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.0.14a1...0.0.14a2)
 
-**Merged pull requests:**
-
-- fix: rename bare lang code locale directories [\#53](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/53) ([ovos-localize[bot]](https://github.com/apps/ovos-localize))
-
 ## [0.0.14a1](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.0.14a1) (2026-03-24)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.0.13a3...0.0.14a1)
-
-**Merged pull requests:**
-
-- fix: rename bare lang code locale directories [\#54](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/54) ([ovos-localize[bot]](https://github.com/apps/ovos-localize))
 
 ## [0.0.13a3](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.0.13a3) (2025-12-19)
 
