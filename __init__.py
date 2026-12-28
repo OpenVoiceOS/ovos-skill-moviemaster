@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from ovos_date_parser import nice_date
+from chronologia.spoken import UnsupportedForm, spoken_date
 from ovos_utils import classproperty
 from ovos_utils.log import LOG
 from ovos_utils.parse import fuzzy_match
@@ -8,6 +8,19 @@ from ovos_utils.process_utils import RuntimeRequirements
 from ovos_workshop.decorators import intent_handler
 from ovos_workshop.skills import OVOSSkill
 from tmdbv3api import TMDb, Movie, Person, Genre, Discover
+
+
+def spoken_release(release_date: str, lang: str) -> dict:
+    """The dialog slots of a TMDB date ("1999-03-31"): "year" is the bare date and fits after a preposition, "when" has
+    its own preposition or case (ru "в среду, тридцать первого марта ...")."""
+    date = datetime.strptime(release_date, "%Y-%m-%d")
+    fields = {"day": date.day, "month": date.month, "year": date.year, "weekday": date.weekday()}
+    slots = {"year": spoken_date(lang, **fields, standalone=True)}
+    try:
+        slots["when"] = spoken_date(lang, **fields, at=True)
+    except UnsupportedForm:
+        pass  # fa has no such form, and its dialog uses "year"
+    return slots
 
 
 class MovieMaster(OVOSSkill):
@@ -250,8 +263,8 @@ class MovieMaster(OVOSSkill):
         try:
             if self.active_movie:
                 if self.active_movie.release_date:
-                    self.speak_dialog("movie_year", {"movie": self.active_movie.title, "year": nice_date(
-                        datetime.strptime(self.active_movie.release_date.replace("-", " "), "%Y %m %d"), lang=self.lang)})
+                    self.speak_dialog("movie_year", {"movie": self.active_movie.title,
+                                                     **spoken_release(self.active_movie.release_date, self.lang)})
                 else:
                     self.speak_dialog("movie_year_error", {
                         "movie": self.active_movie.title})
