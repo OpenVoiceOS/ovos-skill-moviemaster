@@ -1,3 +1,3 @@
-film {movie} został wyprodukowany {year}
-"Flic" {movie} został wyprodukowany {year}
-film {movie} został ulotowany {year}
+film {movie} został wyprodukowany {when}
+"Flic" {movie} został wyprodukowany {when}
+film {movie} został ulotowany {when}

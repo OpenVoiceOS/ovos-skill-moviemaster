@@ -18,7 +18,6 @@ themoviedb.org, regardless of whatever ``apiv3`` value a local
 ``settings.json`` may already carry on the host running the test.
 """
 import time
-from datetime import datetime
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import MagicMock, patch
@@ -26,7 +25,6 @@ from unittest.mock import MagicMock, patch
 import pytest
 from ovos_bus_client.message import Message
 from ovos_bus_client.session import Session
-from ovos_date_parser import nice_date
 from ovoscope.routing import PIPELINE, TALLY, get_prototype_minicroft
 
 import ovos_skill_moviemaster as skill_module
@@ -134,11 +132,10 @@ def test_movie_year_speaks_the_fetched_year_and_title(minicroft):
     TALLY.assert_routed(utterance, MOVIE_YEAR, types)
     joined = " ".join(spoken)
 
-    # Computed independently of the skill: same rendering call it uses for
-    # the {year} placeholder, applied here to the fixed payload's own
-    # release_date -- the assertion below fails if the handler renders a
-    # different date (wrong field, unrelated movie, stale cache, ...).
-    expected_year_phrase = nice_date(datetime(2001, 2, 3), lang=LANG)
+    # 3 February 2001, a Saturday: the fixed payload's own release_date. The
+    # assertion below fails if the handler renders a different date (wrong
+    # field, unrelated movie, stale cache, ...).
+    expected_year_phrase = "Saturday, February third two thousand one"
 
     assert spoken, "movie_year handler never spoke anything"
     assert _FAKE_MOVIE.title.lower() in joined.lower(), (

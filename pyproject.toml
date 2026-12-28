@@ -17,7 +17,7 @@ dependencies = [
     "tmdbv3api",
     "ovos-utils>=0.0.28,<1.0.0",
     "ovos-workshop>=8.0.0,<10.0.0",
-    "ovos-date-parser",
+    "chronologia>=0.78.0a1",
 ]
 
 [project.optional-dependencies]
