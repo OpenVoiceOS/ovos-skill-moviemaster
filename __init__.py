@@ -11,8 +11,8 @@ from tmdbv3api import TMDb, Movie, Person, Genre, Discover
 
 
 def spoken_release(release_date: str, lang: str) -> dict:
-    """The dialog slots of a TMDB date ("1999-03-31"): "year" is the bare date and fits after a preposition, "when" has
-    its own preposition or case (ru "в среду, тридцать первого марта ...")."""
+    """The dialog slots of a TMDB date ("1999-03-31"): "when" has its own preposition or case (de "am Mittwoch, dem
+    einunddreißigsten März ..."), "year" is the bare date for a sentence that has the preposition."""
     date = datetime.strptime(release_date, "%Y-%m-%d")
     fields = {"day": date.day, "month": date.month, "year": date.year, "weekday": date.weekday()}
     slots = {"year": spoken_date(lang, **fields, standalone=True)}

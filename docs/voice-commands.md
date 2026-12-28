@@ -29,7 +29,7 @@ The answers are lines of the `.dialog` files in `locale/en-US/dialog/`.
 | `genre_tv_search.intent` | "find comedy tv shows" | `the TV shows with the genre {genre} are;` | `genre_tv_search.dialog` |
 
 - For a description, the skill then speaks the TMDb summary one sentence at a time.
-- `{year}` holds the full release date, not only the year. `{when}` is the same date with its own preposition or case, for a sentence that has none: Russian `был выпущен {when}`.
+- `{year}` holds the full release date, not only the year. `{when}` is the same date with its own preposition or case, for a sentence that has none: German `wurde {when} veröffentlicht`.
 - For a genre search, the skill speaks the list of titles after the answer.
 - The popular and top rated intents read those two TMDb lists. They do not check which films are in cinemas.
 - The skill has no question about a person. It lists the cast of a film ([#164](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/issues/164)).
