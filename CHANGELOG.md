@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.7a1](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.7a1) (2026-12-28)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.6a2...0.7.7a1)
+
+**Merged pull requests:**
+
+- fix: say the release date with the right words in ten locales [\#179](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/179) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.7.6a2](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.7.6a2) (2026-12-28)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.7.6a1...0.7.6a2)
@@ -377,10 +385,6 @@
 ## [0.0.14a3](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.0.14a3) (2026-04-04)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/compare/0.0.14a2...0.0.14a3)
-
-**Merged pull requests:**
-
-- ci: modernize GitHub workflows [\#57](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/pull/57) ([JarbasAl](https://github.com/JarbasAl))
 
 ## [0.0.14a2](https://github.com/OpenVoiceOS/ovos-skill-moviemaster/tree/0.0.14a2) (2026-03-24)
 
